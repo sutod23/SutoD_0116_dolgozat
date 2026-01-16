@@ -1,0 +1,90 @@
+[
+  {
+    "ContainingType": "Suto_Dominik_backend.Controllers.ActorsController",
+    "Method": "GetActorsCount",
+    "RelativePath": "api/actors/feladat12",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Suto_Dominik_backend.Controllers.ActorsController",
+    "Method": "GetActorWithMovies",
+    "RelativePath": "api/actors/feladat9/{name}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Suto_Dominik_backend.Controllers.BooksController",
+    "Method": "AddMovie",
+    "RelativePath": "api/books/feladat13",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uid",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "movie",
+        "Type": "Suto_Dominik_backend.Models.Movie",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Suto_Dominik_backend.Controllers.FilmTypesController",
+    "Method": "GetFilmTypesWithMovies",
+    "RelativePath": "api/filmtypes/feladat11",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Suto_Dominik_backend.Controllers.MoviesController",
+    "Method": "GetAllMovies",
+    "RelativePath": "api/movies/feladat10",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Suto_Dominik_backend.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Suto_Dominik_backend.WeatherForecast, Suto_Dominik_backend, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

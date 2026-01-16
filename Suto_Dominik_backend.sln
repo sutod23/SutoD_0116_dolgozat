@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Suto_Dominik_backend", "Suto_Dominik_backend\Suto_Dominik_backend.csproj", "{00F9063C-5CDB-4764-B11C-B541930638DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00F9063C-5CDB-4764-B11C-B541930638DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00F9063C-5CDB-4764-B11C-B541930638DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00F9063C-5CDB-4764-B11C-B541930638DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00F9063C-5CDB-4764-B11C-B541930638DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DC845DD3-A3B2-44B6-BABD-309214279181}
+	EndGlobalSection
+EndGlobal
